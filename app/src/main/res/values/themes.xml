@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Web2Md" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

@@ -1,0 +1,6 @@
+# (선택) 로컬 빌드 시 기본 API 키를 미리 주입하려면 이 파일을 local.properties로 복사해 값을 입력하세요.
+# 입력하지 않아도 앱 내 '설정' 화면에서 직접 API 키를 입력·암호화 저장할 수 있습니다.
+NAVER_CLIENT_ID=
+NAVER_CLIENT_SECRET=
+GOOGLE_API_KEY=
+GOOGLE_CSE_ID=
